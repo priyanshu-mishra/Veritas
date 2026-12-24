@@ -16,3 +16,7 @@ You can access more information about our Chrome Extension by using the followin
 [Demo Video](https://www.loom.com/share/0055e8f9b29c4257ae892e96767030b1)
 
 [Chrome Extension](https://chrome.google.com/webstore/detail/veritas/felccolfnfeolcgopnmnnpijlhkfcbpm?utm_source=gmail)
+
+## A note on this repository
+
+The extension's main script, `popup.js`, was retired on 24 December 2026. Without it the extension does not run, so what is left here is the rest of the 2020 prototype for reference. [LOG.md](LOG.md) has the details.
